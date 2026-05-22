@@ -1,0 +1,9 @@
+gp2 volumes (price delta $0.020/GB-month):
+------------------------------------------------------------------------------
+  vol-05bebccff1fe89379         10GB  attached=(none)               $0.20/mo savings
+  vol-040a668c22ec906d3         20GB  attached=(none)               $0.40/mo savings
+------------------------------------------------------------------------------
+
+  Total potential savings: $0.60/mo
+
+(dry-run — pass --apply --volume-id <id> to migrate one, or --apply to migrate ALL)

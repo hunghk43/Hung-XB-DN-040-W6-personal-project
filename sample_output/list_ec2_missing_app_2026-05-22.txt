@@ -1,0 +1,9 @@
+EC2 missing:Application — 1 found:
+------------------------------------------------------------------------------
+  i-0a3362bd01f059d79        t3.micro       running      Environment=dev, Owner=Hung_admin, purpose=practice
+
+# After tagging with: python costctl.py --region ap-southeast-2 tag ec2 --id i-0a3362bd01f059d79 --set Application=HealthBot
+# Applied 1 tag(s) to ec2 i-0a3362bd01f059d79: Application=HealthBot
+
+# Re-run shows 0 found (tag fixed):
+# EC2 missing:Application — 0 found:

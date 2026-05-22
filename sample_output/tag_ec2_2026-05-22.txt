@@ -1,0 +1,2 @@
+# Command: python costctl.py --region ap-southeast-2 tag ec2 --id i-0a3362bd01f059d79 --set Application=HealthBot
+Applied 1 tag(s) to ec2 i-0a3362bd01f059d79: Application=HealthBot

@@ -1,0 +1,7 @@
+Found 3 EC2 instance(s) and 2 volume(s) for purpose=practice
+  EC2     i-02c76d0a654a3c417
+  EC2     i-08efb10fd5e2935df
+  EC2     i-0a3362bd01f059d79
+  volume  vol-05bebccff1fe89379
+  volume  vol-040a668c22ec906d3
+dry-run - pass --apply to terminate/delete these resources

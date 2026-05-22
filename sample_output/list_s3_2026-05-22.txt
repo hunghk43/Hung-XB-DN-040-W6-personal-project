@@ -1,0 +1,4 @@
+S3 all — 2 found:
+------------------------------------------------------------------------------
+  cf-templates-12vvp6m92b6ju-us-east-1 bucket         active
+  hung-costctl-demo-355421126938 bucket         active       Application=HealthBot, Environment=dev, Owner=Hung_admin

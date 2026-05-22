@@ -1,0 +1,5 @@
+EC2 all — 3 found:
+------------------------------------------------------------------------------
+  i-02c76d0a654a3c417        t3.micro       running      Application=HealthBot, Environment=dev, Owner=Hung_admin, purpose=practice
+  i-08efb10fd5e2935df        t3.micro       running      Application=HealthBot, Environment=staging, purpose=practice
+  i-0a3362bd01f059d79        t3.micro       running      Environment=dev, Owner=Hung_admin, purpose=practice

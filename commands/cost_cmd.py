@@ -66,4 +66,33 @@ def run(args):
         args.tag   — "key=value" string (REQUIRED)
         args.days  — int, default 7
     """
-    raise NotImplementedError("TODO: implement cost — see module docstring")
+    tag_key, tag_val = parse_kv(args.tag)
+    end = date.today()
+    start = end - timedelta(days=args.days)
+
+    ce = boto3.client("ce")
+    resp = ce.get_cost_and_usage(
+        TimePeriod={"Start": str(start), "End": str(end)},
+        Granularity="DAILY",
+        Metrics=["UnblendedCost"],
+        Filter={"Tags": {"Key": tag_key, "Values": [tag_val]}},
+        GroupBy=[{"Type": "DIMENSION", "Key": "SERVICE"}],
+    )
+
+    totals = defaultdict(float)
+    for day in resp.get("ResultsByTime", []):
+        for group in day.get("Groups", []):
+            service = group["Keys"][0]
+            amount = float(group["Metrics"]["UnblendedCost"]["Amount"])
+            totals[service] += amount
+
+    print(f"Cost for {args.tag} over last {args.days} days ({start} → {end}):")
+    print("-" * 60)
+
+    sorted_services = sorted(totals.items(), key=lambda x: x[1], reverse=True)
+    for service, amount in sorted_services:
+        print(f"  {service:<45} ${amount:>8.2f}")
+
+    print("-" * 60)
+    total = sum(totals.values())
+    print(f"  {'TOTAL':<45} ${total:>8.2f}")

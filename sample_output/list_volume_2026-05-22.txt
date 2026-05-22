@@ -1,0 +1,7 @@
+VOLUME all — 5 found:
+------------------------------------------------------------------------------
+  vol-084cb2759ee8e4191      gp3-30GB       in-use
+  vol-040762567ca24a046      gp3-30GB       in-use
+  vol-05bebccff1fe89379      gp2-10GB       available    Application=HealthBot, Environment=dev, Owner=Hung_admin, purpose=practice
+  vol-040a668c22ec906d3      gp2-20GB       available    Application=HealthBot, Environment=staging, purpose=practice
+  vol-08127d9936503c549      gp3-30GB       in-use

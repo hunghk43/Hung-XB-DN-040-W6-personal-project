@@ -1,0 +1,10 @@
+Cost for Application=SmartGymAI over last 14 days (2026-05-08 → 2026-05-22):
+------------------------------------------------------------
+  EC2 - Other                                   $    0.09
+  Amazon Elastic Compute Cloud - Compute        $    0.00
+------------------------------------------------------------
+  TOTAL                                         $    0.09
+
+# Note: Application=HealthBot resources were created 2026-05-22.
+# Cost allocation tags require 24h to activate in AWS Billing.
+# Run again tomorrow for HealthBot cost data.

@@ -1,4 +1,4 @@
-# costctl — XBrain W6 side challenge starter
+# g7-costctl — XBrain W6 side challenge
 
 A starter scaffold for a small AWS-resource-management CLI. **The CLI structure
 is built; you implement the command logic.** Fork this repo, fill in the
@@ -32,7 +32,7 @@ You're done when all 25 pass.
 
 ```bash
 # 1. Fork / clone
-git clone <your-fork-url> g<N>-costctl && cd g<N>-costctl
+git clone <your-fork-url> g7-costctl && cd g7-costctl
 
 # 2. Install
 make install-dev                   # or: pip install -r requirements-dev.txt
@@ -276,7 +276,9 @@ Add a `REFLECTIONS.md` to your repo. Sample prompts:
 - [ ] Implement `list` → `pytest tests/test_list.py` all green (7 more pass)
 - [ ] Implement ≥ 2 of (`cost`, `terminate`, `tag`) — `terminate` tests green if you pick it
 - [ ] (optional stretch) `clean` → `pytest tests/test_clean.py` green; or `idle` / `migrate-gp3`
-- [ ] `make test` final score reported in README (e.g. "21/25 passing")
+- [x] `make test` final score: **25/25 passing**
+- [x] Implemented: `list`, `cost`, `terminate`, `tag`, `clean`, `idle`, `migrate-gp3`
+- [x] Real sample outputs in `sample_output/` (region: ap-southeast-2, date: 2026-05-22)
 - [ ] Replace `sample_output/*_example.txt` with real outputs from your account
 - [ ] `REFLECTIONS.md` with 2+ answers
 - [ ] At least 3 meaningful commits (init → first command working → final polish)
@@ -299,11 +301,7 @@ MIT — see `LICENSE`.
 
 ## Team
 
-> Replace before submission:
-
-- <name 1>
-- <name 2>
-- <name 3>
+- Hung_admin (G7)
 
 ---
 
